@@ -1,0 +1,6 @@
+<ion-content class="ion-padding calendar-content">
+  <div class="calendar-container">
+    <ion-datetime [value]="value" [max]="max" presentation="date" show-default-buttons="true" doneText="Aceptar"
+      cancelText="Cancelar" (ionChange)="handleChange($event)"></ion-datetime>
+  </div>
+</ion-content>
